@@ -1,0 +1,431 @@
+\documentclass[brazilian]{article} % 1. Set language globally here
+
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{babel} % 2. Load babel WITHOUT options here
+\usepackage{csquotes} 
+
+% Other packages...
+\usepackage{amsmath, amssymb}
+\usepackage{lmodern}
+\usepackage{graphicx}
+\usepackage{xcolor}
+\usepackage{indentfirst}
+\usepackage{microtype}
+\usepackage{float}
+\usepackage{booktabs}
+
+% 3. Hyperref is usually best loaded last among utility packages
+\usepackage{hyperref} 
+
+\usepackage[backend=biber, style=abnt, sorting=nty, backref=true]{biblatex}
+
+\DefineBibliographyStrings{portuguese}{
+  backrefpage = {Citado na página},
+  backrefpages = {Citado nas páginas},
+}
+
+\begin{filecontents}{\jobname.bib}
+@article{LD_Global_Scale,
+  author={Karim, Md. Rezaul and Hermsen, Felix and Chala, Sisay Adugna and De Perthuis, Paola and Mandal, Avikarsha},
+  journal={IEEE Access}, 
+  title={Scalable Semi-Supervised Graph Learning Techniques for Anti Money Laundering}, 
+  year={2024},
+  volume={12},
+  number={},
+  pages={50012-50029},
+  keywords={Topology;Reliability;Fraud;Data models;Vectors;Synthetic data;Semisupervised learning;Anti-money laundering;machine learning on graphs;graph embedding},
+  doi={10.1109/ACCESS.2024.3383784}}
+
+@article{LD_Volume_GD_P,
+  author  = {Levi, M. and Reuter, P. and Halliday, T.},
+  title   = {Can the {AML} system be evaluated without better data?},
+  journal = {Crime, Law and Social Change},
+  year    = {2018},
+  volume  = {69},
+  number  = {2},
+  pages   = {307--328},
+  doi     = {10.1007/s10611-017-9757-4}
+}
+
+@inproceedings{comparativeBitcoin,
+author = {Alarab, Ismail and Prakoonwit, Simant and Nacer, Mohamed Ikbal},
+title = {Comparative Analysis Using Supervised Learning Methods for Anti-Money Laundering in Bitcoin},
+year = {2020},
+isbn = {9781450377645},
+publisher = {Association for Computing Machinery},
+address = {New York, NY, USA},
+url = {https://doi.org/10.1145/3409073.3409078},
+doi = {10.1145/3409073.3409078},
+booktitle = {Proceedings of the 2020 5th International Conference on Machine Learning Technologies},
+pages = {11–17},
+numpages = {7},
+keywords = {Supervised Learning, Financial Forensics, Ensemble Method, Anti-Money Laundering, Anomaly Detection},
+location = {Beijing, China},
+series = {ICMLT '20}
+}
+
+@inproceedings{LD_Stages_Topology,
+  author={Soltani, Reza and Nguyen, Uyen Trang and Yang, Yang and Faghani, Mohammad and Yagoub, Alaa and An, Aijun},
+  booktitle={2016 IEEE 7th Annual Ubiquitous Computing, Electronics and Mobile Communication Conference (UEMCON)}, 
+  title={A new algorithm for money laundering detection based on structural similarity}, 
+  year={2016},
+  volume={},
+  number={},
+  pages={1-7},
+  keywords={Receivers;Topology;Clustering methods;Government;Clustering algorithms;Network topology;Money laundering;money laundering detection;graph theory;structural similarity},
+  doi={10.1109/UEMCON.2016.7777919}}
+
+@article{LD_Traditional_Fail,
+  title   = {The application of data mining techniques in financial fraud detection: A classification framework and an academic review of literature},
+  journal = {Decision Support Systems},
+  volume  = {50},
+  number  = {3},
+  pages   = {559--569},
+  year    = {2011},
+  doi     = {10.1016/j.dss.2010.08.006},
+  author  = {Ngai, E.W.T. and Hu, Yong and Wong, Y.H. and Chen, Yijun and Sun, Xin}
+}
+
+@article{Pix_Risk,
+    title={5 anos de Pix: ataques cibernéticos disparam e BC corre contra o crime},
+    journal={Poder360},
+    year={2025},
+}
+
+@article{Pix_Supply_Chain,
+    title={Ataque ao sistema Pix: entenda o maior roubo cibernético do sistema financeiro nacional},
+    author={Clavis SIEM},
+    year={2025},
+}
+
+@article{Graph_Analytic_AML,
+  author={Karim, Md. Rezaul and Hermsen, Felix and Chala, Sisay Adugna and De Perthuis, Paola and Mandal, Avikarsha},
+  journal={IEEE Access}, 
+  title={Scalable Semi-Supervised Graph Learning Techniques for Anti Money Laundering}, 
+  year={2024},
+  volume={12},
+  number={},
+  pages={50012-50029},
+  keywords={Topology;Reliability;Fraud;Data models;Vectors;Synthetic data;Semisupervised learning;Anti-money laundering;machine learning on graphs;graph embedding},
+  doi={10.1109/ACCESS.2024.3383784}}
+
+
+@article{Oliveira_2025,
+  title = {Complex networks-based anomaly detection for financial transactions in anti-money laundering},
+  author = {Oliveira, Rodrigo Marcel Araujo and Sant'Anna, Angelo Marcio Oliveira and Ferreira, Paulo Henrique},
+  journal = {Forensic Science International: Digital Investigation},
+  volume = {55},
+  pages = {302005},
+  year = {2025},
+  issn = {2666-2817},
+  doi = {10.1016/j.fsidi.2025.302005},
+  publisher = {Elsevier}
+}
+
+@article{GNN_Fraud_Review,
+  title   = {Financial Fraud Detection Using Graph Neural Networks: A Systematic Review},
+  journal = {Expert Systems with Applications},
+  volume  = {240},
+  pages   = {122156},
+  year    = {2024},
+  issn    = {0957-4174},
+  doi     = {10.1016/j.eswa.2023.122156},
+  author  = {Motie, S. and Raahemi, B.}
+}
+
+@article{GNN_Complex_Patterns,
+  title     = {Graph neural networks for financial fraud detection: a review},
+  author    = {Cheng, Dawei and Zou, Yao and Xiang, Sheng and Jiang, Changjun},
+  journal   = {Frontiers of Computer Science},
+  volume    = {19},
+  pages     = {199609},
+  year      = {2025},
+  publisher = {Springer},
+  doi       = {10.1007/s11704-024-40474-y}
+}
+
+@article{Centrality_SNA,
+  title={USING GRAPH CENTRALITY METRICS FOR DETECTION OF SUSPICIOUS TRANSACTIONS},
+  author={Rustem Baigabyl and Aliya Nugumanova and Mariia Sodnomova},
+  journal={Scientific Journal of Astana IT University},
+  year={2025},
+  url={https://api.semanticscholar.org/CorpusID:280509688}
+}
+
+@article{Weirdnodes_2025,
+  title={Weirdnodes: Centrality-based anomaly detection on temporal networks for the anti-financial crime domain},
+  author={Vilella, Salvatore and Capozzi, Arthur and Fornasiero, Marco and Moncalvo, Dario and Ricci, Valeria and Ronchiadin, Silvia and Ruffo, Giancarlo},
+  journal={Applied Network Science},
+  volume={10},
+  pages={14},
+  year={2025},
+  publisher={Springer},
+  doi={10.1007/s41109-025-00702-1}
+}
+
+@article{Deprez2025AdvancesIC,
+  title={Advances in Continual Graph Learning for Anti‐Money Laundering Systems: A Comprehensive Review},
+  author={Bruno Deprez and Wei Wei and Wouter Verbeke and Bart Baesens and Kevin Mets and Tim Verdonck},
+  journal={Wiley Interdisciplinary Reviews: Computational Statistics},
+  year={2025},
+  volume={17},
+  url={https://api.semanticscholar.org/CorpusID:277467308}
+}
+
+@article{Scalable_SemiSupervised_2024,
+  author={Karim, Md. Rezaul and Hermsen, Felix and Chala, Sisay Adugna and De Perthuis, Paola and Mandal, Avikarsha},
+  journal={IEEE Access}, 
+  title={Scalable Semi-Supervised Graph Learning Techniques for Anti Money Laundering}, 
+  year={2024},
+  volume={12},
+  number={},
+  pages={50012-50029},
+  keywords={Topology;Reliability;Fraud;Data models;Vectors;Synthetic data;Semisupervised learning;Anti-money laundering;machine learning on graphs;graph embedding},
+  doi={10.1109/ACCESS.2024.3383784}}
+
+
+@inproceedings{BOND_NeurIPS_2022,
+author = {Liu, Kay and Dou, Yingtong and Zhao, Yue and Ding, Xueying and Hu, Xiyang and Zhang, Ruitong and Ding, Kaize and Chen, Canyu and Peng, Hao and Shu, Kai and Sun, Lichao and Li, Jundong and Chen, George H. and Jia, Zhihao and Yu, Philip S.},
+title = {BOND: benchmarking unsupervised outlier node detection on static attributed graphs},
+year = {2022},
+isbn = {9781713871088},
+publisher = {Curran Associates Inc.},
+address = {Red Hook, NY, USA},
+booktitle = {Proceedings of the 36th International Conference on Neural Information Processing Systems},
+articleno = {1959},
+numpages = {15},
+location = {New Orleans, LA, USA},
+series = {NIPS '22}
+}
+
+
+@article{Louvain_Leiden_2019,
+author = {Traag, V. and Waltman, L. and van Eck, Nees Jan},
+year = {2019},
+month = {03},
+pages = {5233},
+title = {From Louvain to Leiden: guaranteeing well-connected communities},
+volume = {9},
+journal = {Scientific Reports},
+doi = {10.1038/s41598-019-41695-z}
+}
+
+@inproceedings{Altman2023Realistic,
+author = {Altman, Erik and Blanusa, Jovan and Niederhäusern, Luc and Egressy, Beni and Anghel, Andreea and Atasu, Kubilay},
+year = {2023},
+month = {12},
+pages = {},
+title = {Realistic Synthetic Financial Transactions for Anti-Money Laundering Models}
+}
+
+@inproceedings{Weighted_HITS_2024,
+    title={Detecting Suspicious Customers in Money Laundering Activities Using Weighted HITS Algorithm},
+    author={El-Kilany, Ayman and Ayoub, Alia Magdy and El Kadi, Hatem Mohamed},
+    booktitle={2024 5th International Conference on Artificial Intelligence, Robotics and Control (AIRC)},
+    pages={112--117},
+    year={2024},
+    organization={IEEE},
+    doi={10.1109/AIRC61399.2024.10672043}
+}
+@article{Dumitrescu2022Anomaly,
+  author={Dumitrescu, Bogdan and Băltoiu, Andra and Budulan, Ştefania},
+  journal={IEEE Access}, 
+  title={Anomaly Detection in Graphs of Bank Transactions for Anti Money Laundering Applications}, 
+  year={2022},
+  volume={10},
+  number={},
+  pages={47699-47714},
+  keywords={Feature extraction;Anomaly detection;Task analysis;Robustness;Matrix decomposition;Linear programming;Anomaly detection;bank transactions;money laundering;graphs;egonet;random walk},
+  doi={10.1109/ACCESS.2022.3170467}
+}
+
+
+\end{filecontents}
+
+\addbibresource{\jobname.bib}
+
+\begin{document}
+
+\begin{center}
+    \includegraphics[width=2.5cm]{uerj-logo.png} \\ 
+    \vspace{0.5cm}
+    
+    {\color{blue} \Large Metodologia Científica} \\
+    \vspace{0.5cm}
+    
+    {\color{blue} \large Tarefa do Módulo do Anteprojeto do Projeto Final de Curso} \\
+    \vspace{1cm}
+    
+    \textbf{Análise Estrutural versus Aprendizado Profundo em Grafos: Uma Avaliação Comparativa na Detecção de Lavagem de Dinheiro} \\
+    \vspace{1cm}
+    
+    \textbf{Pedro Caetano Pires}
+\end{center}
+
+\section{Introdução}
+
+A lavagem de dinheiro e a fraude financeira configuram ameaças sistêmicas à integridade econômica global, movimentando anualmente trilhões de dólares \cite{LD_Volume_GD_P}. No cenário brasileiro, a rápida digitalização dos meios de pagamento, exemplificada pelo Pix, forneceu ao crime organizado ferramentas para a dispersão veloz de ativos ilícitos, desafiando mecanismos tradicionais de controle baseados em regras estáticas \cite{Pix_Risk, Pix_Supply_Chain}. Diante da insuficiência desses métodos convencionais contra tipologias complexas de ocultação \cite{LD_Traditional_Fail}, a literatura aponta para a necessidade de migrar da análise tabular para a modelagem de grafos, pois esta permite a identificação de anomalias topológicas invisíveis a olho nu. \cite{Oliveira_2025}.
+
+A principal justificativa para este trabalho reside no dilema atual entre a eficácia preditiva e a interpretabilidade regulatória. Enquanto as \textit{Graph Neural Networks} (GNNs) representam o estado da arte na detecção de padrões não-lineares \cite{GNN_Complex_Patterns}, elas frequentemente operam como modelos de "caixa-preta" \cite{GNN_Fraud_Review}. Em contrapartida, métodos clássicos baseados em centralidade oferecem transparência inerente e podem filtrar comportamentos suspeitos com baixo custo computacional \cite{Weirdnodes_2025}. Este estudo busca validar métodos híbridos e reduzir falsos positivos, preenchendo a lacuna de comparações diretas em dados sintéticos de alta fidelidade como o \texttt{AMLworld}.
+
+O objetivo geral deste trabalho é avaliar e comparar a eficácia de métodos tradicionais de análise topológica de grafos e de GNNs na detecção de contas fraudulentas. Para tanto, a rede de transações será modelada como um grafo dirigido e ponderado, aplicando-se protocolos de divisão temporal para evitar vazamento de dados \cite{Scalable_SemiSupervised_2024}. A metodologia estabelece um \textit{baseline} clássico utilizando algoritmos determinísticos, como o \textit{Weighted HITS} para classificação de papéis na rede \cite{Weighted_HITS_2024} e o algoritmo \textit{Leiden} para detecção de comunidades \cite{Louvain_Leiden_2019}. Posteriormente, modelos de GNNs serão treinados para a classificação de nós, permitindo uma avaliação comparativa através de métricas robustas para dados desbalanceados, como AUPRC e F1-Score, conforme protocolos de \textit{benchmarking} atuais \cite{Scalable_SemiSupervised_2024}.
+
+\section{Metodologia de Trabalho}
+
+A metodologia proposta para este trabalho adota uma abordagem experimental e comparativa, dividida em quatro fases distintas: modelagem dos dados, aplicação de métodos clássicos de análise de redes, implementação de métodos baseados em Inteligência Artificial (GNNs) e, por fim, a avaliação comparativa dos resultados. O estudo utilizará o conjunto de dados sintético \texttt{AMLworld} para simular cenários de lavagem de dinheiro.
+
+\subsection{Fase I: Modelagem e Preparação dos Dados}
+
+A primeira etapa consiste no pré-processamento do \textit{dataset} \texttt{AMLworld} e na sua estruturação em um formato de grafo, fundamental para a aplicação dos algoritmos subsequentes.
+
+\begin{itemize}
+    \item \textbf{Filtragem e Agregação dos Dados:} O foco será em transações diretas (ACH) de moeda única, visando modelar o fluxo de caixa em sistemas de pagamento instantâneo, como o PIX. Será criado um conjunto de dados diferente para cada moeda presente no \textit{AMLworld}.
+    
+    \item \textbf{Construção do Grafo Direcionado:} Será realizada a agregação de contas que pertençam à mesma entidade em um único nó. O grafo resultante será um Grafo Direcionado e Ponderado (\textit{DiGraph}) $G = (V, E)$ \cite{Dumitrescu2022Anomaly}, onde a direção da aresta indica o fluxo de pagamento. As transações serão agregadas em janelas de tempo (\textit{time steps}), de modo que cada aresta represente o fluxo cumulativo entre duas contas durante o período estabelecido \cite{Weirdnodes_2025}. A estrutura da rede será analisada como um sistema complexo com potencial para exibir padrões de lavagem de dinheiro como ciclos \cite{Dumitrescu2022Anomaly}, estrelas (\textit{volcanoes/blackholes}) \cite{Weirdnodes_2025} e subgrafos densos (\textit{cliques}) \cite{Dumitrescu2022Anomaly}.
+
+    \item \textbf{Definição de Atributos:}
+    \begin{itemize}
+        \item \textbf{Nas Arestas ($E$):} Serão agregados, por janela de tempo:
+        \begin{enumerate}
+            \item Peso ($w_{k\ell}$): O valor total transferido (volume).
+            \item Contagem ($n_{k\ell}$): O número de transações que compõem a aresta agregada.
+        \end{enumerate}
+        
+        \item \textbf{Nos Nós ($V$) - Base:}
+        \begin{enumerate}
+            \item Atributos Inerentes: ID da entidade e se é fraudulento ou não.
+            \item Atributos Comportamentais (\textit{Features de Fluxo}): Métricas estatísticas do vértice dentro da janela de tempo, como Grau (\textit{In/Out-degree}) e Total de Montante (\textit{In/Out-strength}), Montante Médio.
+        \end{enumerate}
+    \end{itemize}
+
+\end{itemize}
+
+\subsection{Fase II: Abordagem Clássica (Análise Estrutural sem IA)}
+
+Nesta fase, serão aplicados métodos de \textit{Social Network Analysis} (SNA) para identificar padrões topológicos suspeitos \textbf{sem o uso de aprendizado de máquina}. O objetivo é estabelecer um \textit{baseline} de interpretabilidade e eficácia, baseando-se na premissa de que anomalias financeiras distorcem a topologia natural da rede \cite{LD_Stages_Topology}.
+
+\begin{itemize}
+    \item \textbf{Métricas de Centralidade e Ranqueamento:} Serão calculadas métricas determinísticas para identificar e ranquear nós com comportamento anômalo na rede, conforme validado por estudos recentes que utilizam centralidade para detecção de crimes financeiros \cite{Weirdnodes_2025}:
+    \begin{itemize}
+        \item \textbf{Weighted HITS (Hubs and Authorities):}  Diferente do HITS tradicional, esta versão pondera as arestas pelo valor monetário das transações para calcular dois scores vitais para AML \cite{Weighted_HITS_2024}:
+        \begin{itemize}
+            \item \textbf{Authority Score:} Mede a importância do nó como receptor de fundos (inflow). Scores altos indicam "contas-bolsão" ou alvos de convergência de fundos ilícitos (\textit{black holes}).
+            \item \textbf{Hub Score:} Mede a relevância do nó como dispersor (outflow). Scores altos indicam contas utilizadas para pulverizar fundos (\textit{volcanoes}) e camuflar a origem do dinheiro.
+        \end{itemize}
+        \item \textbf{PageRank:} Para identificar contas com alta influência no fluxo financeiro global.\cite{Weirdnodes_2025}
+        \item \textbf{Betweenness Centrality:} Para detectar contas que atuam como "pontes" entre diferentes grupos, comuns em esquemas de estratificação (\textit{layering}).\cite{Centrality_SNA}
+        \item \textbf{Degree Centrality (In/Out):} Para sinalizar contas que recebem ou enviam volumes desproporcionais de conexões, uma heurística eficaz na detecção de \textit{hubs} ilícitos \cite{Centrality_SNA}.
+    \end{itemize}
+    \item \textbf{Detecção de Comunidades:} Utilização do algoritmo \textbf{Leiden} para identificar aglomerados densos de contas. Esta técnica visa detectar subgrafos que exibem estruturas típicas de lavagem de dinheiro, como ciclos fechados ou padrões de dispersão e recolhimento (\textit{fan-out/fan-in}), baseando-se puramente na densidade de conexões. \cite{Louvain_Leiden_2019}
+\end{itemize}
+
+\subsection{Fase III: Abordagem com Inteligência Artificial (GNNs)}
+
+A terceira fase focará no treinamento de uma \textit{Graph Neural Network} (GNN) para a tarefa de classificação de nós (binária: lícito ou ilícito), introduzindo a capacidade de aprendizado de representação não-linear.
+
+\begin{itemize}
+    \item \textbf{Arquitetura do Modelo:} Será implementada uma arquitetura baseada em \textbf{GCN (Graph Convolutional Network)}. Diferente dos métodos clássicos, estas redes são capazes de agregar informações dos vizinhos de cada nó para \textbf{aprender} representações (\textit{embeddings}) complexas que capturam dependências latentes na rede de transações \cite{GNN_Complex_Patterns}.
+    \item \textbf{Treinamento:} O modelo será treinado de forma supervisionada \cite{Scalable_SemiSupervised_2024}), utilizando os rótulos fornecidos pelo \textit{dataset} \texttt{AMLworld}. O objetivo é verificar se a IA consegue distinguir padrões de fraude que escapam às métricas estáticas definidas na Fase II.
+\end{itemize}
+
+\subsection{Fase IV: Avaliação Comparativa}
+
+A etapa final consiste na comparação quantitativa e qualitativa entre a abordagem clássica e a abordagem baseada em IA.
+
+\begin{itemize}
+    \item \textbf{Métricas de Desempenho:} Devido ao forte desequilíbrio das classes (poucas fraudes em relação a transações legítimas), a Acurácia não será a métrica principal \cite{comparativeBitcoin}. A avaliação priorizará:
+    \begin{itemize}
+     \subsubsection{Métricas exclusivas para a abordagem clássica:}
+        \item \textbf{Precision@k (P@k):} Mede a proporção de nós no top k (os mais suspeitos de acordo com a métrica de centralidade) que são fraudes rotuladas. \cite{BOND_NeurIPS_2022}
+        \item \textbf{Recall@k (R@k):} Mede a proporção de todas as anomalias reais que estão contidas no top k.  \cite{Weirdnodes_2025}
+     \subsubsection{Métricas para a abordagem clássica e com IA:}
+        \item \textbf{F1-Score (Classe Ilícita):} Média harmônica entre precisão e sensibilidade.  \cite{Graph_Analytic_AML}
+        \item \textbf{Recall (Sensibilidade):} A capacidade do modelo de detectar a maior quantidade possível de fraudes reais. \cite{comparativeBitcoin}
+        \item \textbf{AUPR (Area Under Precision-Recall Curve):} Métrica robusta para dados desbalanceados.\cite{BOND_NeurIPS_2022}
+        
+    \end{itemize}
+\end{itemize}
+
+\section{Revisão da Literatura}
+
+A revisão da literatura para este trabalho concentra-se em três eixos fundamentais: a detecção de anomalias baseada em engenharia de \textit{features} e topologia clássica, a aplicação de \textit{Graph Neural Networks} (GNNs) para detecção de fraudes financeiras, e a validação metodológica através de dados sintéticos e protocolos de \textit{benchmarking}. A seguir, são descritos os trabalhos mais relevantes identificados que fundamentam a metodologia comparativa proposta.
+
+\subsection{Métodos Clássicos e Análise Topológica}
+
+A base para a detecção de lavagem de dinheiro sem o uso de aprendizagem profunda reside na extração manual de características topológicas da rede. O trabalho de \textcite{Dumitrescu2022Anomaly} é seminal para esta abordagem, propondo um pipeline de detecção de anomalias em transações bancárias baseado em \textit{features} de grafos clássicas. Os autores destacam a eficácia do uso de \textit{Reduced Egonets} (egonets reduzidos), uma técnica projetada para filtrar ruído e identificar peculiaridades estruturais em padrões de fraude que métricas globais simples poderiam ignorar. Além disso, o estudo detalha a modelagem do grafo $G = (V, E)$, onde as arestas ponderadas representam o fluxo monetário, servindo como referência para a construção do \textit{baseline} deste projeto.
+
+Complementando a visão estática, \textcite{Weirdnodes_2025} validam a aplicação de métricas de centralidade em um contexto de redes temporais. O estudo, intitulado "Weirdnodes", argumenta que em grafos financeiros ponderados, métricas como \textit{Strength} (conectividade ponderada) e \textit{PageRank} são frequentemente mais informativas do que o simples grau do nó. A metodologia proposta trata a detecção de anomalias como um problema de recuperação de informação ranqueada (\textit{ranked retrieval}), oferecendo uma lista dos "top-k" nós mais suspeitos, o que reforça a necessidade de métricas interpretáveis como linha de base antes da aplicação de modelos de caixa-preta.
+
+\subsection{Aprendizado Profundo e Dados Sintéticos}
+
+A transição para métodos baseados em Inteligência Artificial é fundamentada pela revisão abrangente realizada por \textcite{GNN_Complex_Patterns}. Este trabalho explora a capacidade superior das GNNs em capturar relações não-lineares e dependências complexas que escapam aos métodos tradicionais. O artigo categoriza as arquiteturas de GNN mais adequadas para o domínio financeiro e aponta que, apesar da alta performance, os desafios futuros residem na escalabilidade e na interpretabilidade dos modelos, justificando a comparação crítica proposta neste anteprojeto.
+
+Para viabilizar o treinamento e a avaliação desses modelos complexos em um domínio onde dados reais são escassos e confidenciais, o trabalho de \textcite{Altman2023Realistic} torna-se fundamental. Os autores apresentam o desenvolvimento e a validação de simuladores financeiros capazes de gerar \textit{datasets} sintéticos de alta fidelidade, como os gerados pelo \textit{AMLSim}. Este estudo é crucial para o projeto pois legitima o uso do \textit{dataset} \texttt{AMLworld}, demonstrando que dados sintéticos calibrados conseguem replicar padrões tipológicos de lavagem de dinheiro (como \textit{fan-in} e \textit{fan-out}) com realismo suficiente para o \textit{benchmarking} rigoroso de algoritmos de aprendizado de máquina.
+
+\subsection{Benchmarking e Avaliação}
+
+Para garantir uma comparação justa entre métodos clássicos e baseados em IA, o estudo "BOND" de \textcite{BOND_NeurIPS_2022} estabelece um \textit{framework} rigoroso para a detecção de outliers em grafos. Embora focado em métodos não supervisionados, o trabalho é essencial por distinguir entre anomalias estruturais (foco das GNNs) e anomalias contextuais (foco dos métodos clássicos). O estudo destaca que a eficácia de um algoritmo depende intrinsecamente do tipo de outlier predominante no \textit{dataset}, fornecendo a base teórica para a análise comparativa das métricas de desempenho (AUPR, F1-Score) que serão utilizadas na Fase IV deste projeto.
+
+\subsection{Análise Comparativa dos Trabalhos}
+
+A Tabela \ref{tab:revisao_bibliografica} resume as principais contribuições dos artigos analisados, categorizando-os por foco metodológico e técnica principal. A análise conjunta destes trabalhos evidencia a robustez da metodologia proposta: ela une a interpretabilidade dos métodos clássicos (Dumitrescu et al., Vilella et al.) com a potência das GNNs (Cheng et al.), sustentada por dados de alta qualidade (Altman et al.) e avaliada sob protocolos rigorosos (Liu et al.).
+
+\begin{table}[h!]
+\centering
+\caption{Resumo comparativo das obras relacionadas.}
+\label{tab:revisao_bibliografica}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{|l|l|l|l|}
+\hline
+\textbf{Referência} & \textbf{Foco Principal} & \textbf{Técnica Principal} & \textbf{Contribuição para o Projeto} \\ \hline
+Dumitrescu et al. (2022) \cite{Dumitrescu2022Anomaly} & Baseline Clássico & Reduced Egonets + Isolation Forest & Define as features topológicas manuais para a Fase II (sem IA). \\ \hline
+Vilella et al. (2025) \cite{Weirdnodes_2025} & Redes Temporais & Centralidade (PageRank, Strength) & Valida o uso de métricas de centralidade para ranqueamento temporal. \\ \hline
+Cheng et al. (2025) \cite{GNN_Complex_Patterns} & Revisão de GNNs & GCN, GAT, GraphSAGE & Fundamenta a escolha das arquiteturas de IA para a Fase III. \\ \hline
+Altman et al. (2023) \cite{Altman2023Realistic} & Dados Sintéticos & Simulação Multiagente (AMLSim) & Valida o uso do dataset \texttt{AMLworld} para treinamento realista. \\ \hline
+Liu et al. (2022) \cite{BOND_NeurIPS_2022} & Avaliação & Benchmarking Sistemático & Fornece o protocolo para distinguir eficácia em diferentes tipos de anomalias. \\ \hline
+\end{tabular}%
+}
+\end{table}
+
+\section{Conclusão}
+
+O combate à lavagem de dinheiro exige uma evolução constante das ferramentas de monitoramento, dada a sofisticação crescente dos esquemas de ocultação de ativos em redes financeiras digitais. Este projeto foca em uma investigação comparativa rigorosa entre duas abordagens distintas: a análise estrutural clássica, fundamentada em métricas de centralidade e detecção de comunidades \cite{Weirdnodes_2025}, e a aplicação de inteligência artificial através de \textit{Graph Neural Networks} (GNNs) \cite{GNN_Complex_Patterns}.
+
+A metodologia proposta foi desenhada para isolar a eficácia real de cada abordagem. Ao estabelecer um \textit{baseline} sólido na Fase II com algoritmos determinísticos como o Weighted HITS e o Leiden, o trabalho garante que a aplicação subsequente de GNNs na Fase III seja avaliada não apenas por sua acurácia bruta, mas pelo seu ganho marginal de performance em relação a métodos mais simples e inerentemente interpretáveis. A utilização de protocolos de avaliação robustos, alinhados ao estado da arte de detecção de outliers em grafos \cite{BOND_NeurIPS_2022}, e de métricas focadas no desequilíbrio de classes (AUPRC, F1-Score), assegura que os resultados reflitam a realidade operacional de sistemas AML, onde a redução de falsos positivos é tão crítica quanto a detecção de fraudes.
+
+Espera-se que os resultados deste estudo contribuam para o preenchimento da lacuna identificada na revisão bibliográfica: a escassez de comparações diretas e controladas entre a topologia clássica e o \textit{Deep Learning} em grafos sintéticos de alta fidelidade como o \texttt{AMLworld}. Em última análise, este trabalho visa fornecer diretrizes empíricas sobre o \textit{trade-off} entre a capacidade de detecção de padrões não-lineares complexos das GNNs e a transparência regulatória dos métodos clássicos, apontando caminhos para o desenvolvimento de sistemas híbridos mais eficazes.
+
+\printbibliography[title=Referências Bibliográficas]
+
+\section{Cronograma}
+
+\begin{table}[ht]
+\centering
+\caption{Cronograma de Atividades (6 Meses)}
+\label{tab:cronograma}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{|l|c|c|c|c|c|c|}
+\hline
+\textbf{Atividade / Mês} & \textbf{Mês 1} & \textbf{Mês 2} & \textbf{Mês 3} & \textbf{Mês 4} & \textbf{Mês 5} & \textbf{Mês 6} \\ \hline
+\textbf{Fase I: Preparação e Modelagem} & & & & & & \\ \hline
+Modelagem do Grafo (Nós/Arestas) & X & & & & & \\ \hline
+Definição e Cálculo de Atributos & X & & & & & \\ \hline
+Divisão Temporal (Train/Test Split) & X & & & & & \\ \hline
+\textbf{Fase II: Abordagem Clássica} & & & & & & \\ \hline
+Cálculo de Métricas (PageRank, HITS) & & X & & & & \\ \hline
+Detecção de Comunidades (Leiden) & & X & & & & \\ \hline
+Análise de Baseline e Interpretação & & & X & & & \\ \hline
+\textbf{Fase III: Abordagem com IA (GNNs)} & & & & & & \\ \hline
+Implementação de GNNs (GCN/GraphSAGE) & & & X & X & & \\ \hline
+Treinamento e Otimização de Hiperparâmetros & & & & X & & \\ \hline
+\textbf{Fase IV: Avaliação e Escrita} & & & & & & \\ \hline
+Avaliação Comparativa (F1, AUPR) & & & & & X & \\ \hline
+Análise de Resultados e Conclusão & & & & & X & X \\ \hline
+Escrita e Revisão da Monografia & & & & & X & X \\ \hline
+Defesa do TCC & & & & & & X \\ \hline
+\end{tabular}%
+}
+\end{table}
+
+\end{document}
