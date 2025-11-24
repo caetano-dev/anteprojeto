@@ -1,0 +1,951 @@
+% $ biblatex auxiliary file $
+% $ biblatex bbl format version 3.2 $
+% Do not modify the above lines!
+%
+% This is an auxiliary file used by the 'biblatex' package.
+% This file may safely be deleted. It will be recreated by
+% biber as required.
+%
+\begingroup
+\makeatletter
+\@ifundefined{ver@biblatex.sty}
+  {\@latex@error
+     {Missing 'biblatex' package}
+     {The bibliography requires the 'biblatex' package.}
+      \aftergroup\endinput}
+  {}
+\endgroup
+
+
+\refsection{0}
+  \datalist[entry]{nty/global//global/global}
+    \entry{Pix_Risk}{article}{}
+      \field{sortinit}{5}
+      \field{sortinithash}{20e9b4b0b173788c5dace24730f47d8c}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Poder360}
+      \field{title}{5 anos de Pix: ataques cibernéticos disparam e BC corre contra o crime}
+      \field{year}{2025}
+    \endentry
+    \entry{comparativeBitcoin}{inproceedings}{}
+      \name{author}{3}{}{%
+        {{un=0,uniquepart=base,hash=53e68018c2c8365d9e333c5491495a09}{%
+           family={Alarab},
+           familyi={A\bibinitperiod},
+           given={Ismail},
+           giveni={I\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=014c5d02d1476e5aea6db237b7be7885}{%
+           family={Prakoonwit},
+           familyi={P\bibinitperiod},
+           given={Simant},
+           giveni={S\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=38431ab5b44fe5c2e95690c1d5dca749}{%
+           family={Nacer},
+           familyi={N\bibinitperiod},
+           given={Mohamed\bibnamedelima Ikbal},
+           giveni={M\bibinitperiod\bibinitdelim I\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{location}{1}{%
+        {Beijing, China}%
+      }
+      \list{publisher}{1}{%
+        {Association for Computing Machinery}%
+      }
+      \strng{namehash}{9371a5ff9d804a281d073ad8c29f3f67}
+      \strng{fullhash}{9371a5ff9d804a281d073ad8c29f3f67}
+      \strng{bibnamehash}{9371a5ff9d804a281d073ad8c29f3f67}
+      \strng{authorbibnamehash}{9371a5ff9d804a281d073ad8c29f3f67}
+      \strng{authornamehash}{9371a5ff9d804a281d073ad8c29f3f67}
+      \strng{authorfullhash}{9371a5ff9d804a281d073ad8c29f3f67}
+      \field{sortinit}{A}
+      \field{sortinithash}{2f401846e2029bad6b3ecc16d50031e2}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{booktitle}{Proceedings of the 2020 5th International Conference on Machine Learning Technologies}
+      \field{isbn}{9781450377645}
+      \field{series}{ICMLT '20}
+      \field{title}{Comparative Analysis Using Supervised Learning Methods for Anti-Money Laundering in Bitcoin}
+      \field{year}{2020}
+      \field{pages}{11\bibrangedash 17}
+      \range{pages}{7}
+      \verb{doi}
+      \verb 10.1145/3409073.3409078
+      \endverb
+      \verb{urlraw}
+      \verb https://doi.org/10.1145/3409073.3409078
+      \endverb
+      \verb{url}
+      \verb https://doi.org/10.1145/3409073.3409078
+      \endverb
+      \keyw{Supervised Learning,Financial Forensics,Ensemble Method,Anti-Money Laundering,Anomaly Detection}
+    \endentry
+    \entry{Altman2023Realistic}{inproceedings}{}
+      \name{author}{6}{}{%
+        {{un=0,uniquepart=base,hash=d26bb1f34e6292c74458491ef244a4fd}{%
+           family={Altman},
+           familyi={A\bibinitperiod},
+           given={Erik},
+           giveni={E\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=ac3cd014ffcfc427fbbd0b981ef4e322}{%
+           family={Blanusa},
+           familyi={B\bibinitperiod},
+           given={Jovan},
+           giveni={J\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=ed01ad71dfebfefb182f8da1c728708d}{%
+           family={Niederhäusern},
+           familyi={N\bibinitperiod},
+           given={Luc},
+           giveni={L\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=26a5952d9a6bf76b1bd8f000bbf36ae6}{%
+           family={Egressy},
+           familyi={E\bibinitperiod},
+           given={Beni},
+           giveni={B\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=1f91ab368e4d0f766cfebdafa691b404}{%
+           family={Anghel},
+           familyi={A\bibinitperiod},
+           given={Andreea},
+           giveni={A\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=e506d738dab0d7ce64ac792e35eadfef}{%
+           family={Atasu},
+           familyi={A\bibinitperiod},
+           given={Kubilay},
+           giveni={K\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{05f619ed7bb49f9a27ea72b184e6340e}
+      \strng{fullhash}{c0f87f6eec991074b7c9e96672450305}
+      \strng{bibnamehash}{05f619ed7bb49f9a27ea72b184e6340e}
+      \strng{authorbibnamehash}{05f619ed7bb49f9a27ea72b184e6340e}
+      \strng{authornamehash}{05f619ed7bb49f9a27ea72b184e6340e}
+      \strng{authorfullhash}{c0f87f6eec991074b7c9e96672450305}
+      \field{sortinit}{A}
+      \field{sortinithash}{2f401846e2029bad6b3ecc16d50031e2}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{month}{12}
+      \field{title}{Realistic Synthetic Financial Transactions for Anti-Money Laundering Models}
+      \field{year}{2023}
+    \endentry
+    \entry{Centrality_SNA}{article}{}
+      \name{author}{3}{}{%
+        {{un=0,uniquepart=base,hash=8aabf47caf88aab606e9f0a266963367}{%
+           family={Baigabyl},
+           familyi={B\bibinitperiod},
+           given={Rustem},
+           giveni={R\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=1f3119c2cd55056f3d07aa99ae84767d}{%
+           family={Nugumanova},
+           familyi={N\bibinitperiod},
+           given={Aliya},
+           giveni={A\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=c8979c4d8b5b8831bce468a5c0b8fc75}{%
+           family={Sodnomova},
+           familyi={S\bibinitperiod},
+           given={Mariia},
+           giveni={M\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{010b17793371bc0468cf9f1f0b0eb710}
+      \strng{fullhash}{010b17793371bc0468cf9f1f0b0eb710}
+      \strng{bibnamehash}{010b17793371bc0468cf9f1f0b0eb710}
+      \strng{authorbibnamehash}{010b17793371bc0468cf9f1f0b0eb710}
+      \strng{authornamehash}{010b17793371bc0468cf9f1f0b0eb710}
+      \strng{authorfullhash}{010b17793371bc0468cf9f1f0b0eb710}
+      \field{sortinit}{B}
+      \field{sortinithash}{d7095fff47cda75ca2589920aae98399}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Scientific Journal of Astana IT University}
+      \field{title}{USING GRAPH CENTRALITY METRICS FOR DETECTION OF SUSPICIOUS TRANSACTIONS}
+      \field{year}{2025}
+      \verb{urlraw}
+      \verb https://api.semanticscholar.org/CorpusID:280509688
+      \endverb
+      \verb{url}
+      \verb https://api.semanticscholar.org/CorpusID:280509688
+      \endverb
+    \endentry
+    \entry{GNN_Complex_Patterns}{article}{}
+      \name{author}{4}{}{%
+        {{un=0,uniquepart=base,hash=12a69c819168b5c40b19d2f4f9abf9ab}{%
+           family={Cheng},
+           familyi={C\bibinitperiod},
+           given={Dawei},
+           giveni={D\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=41fc8625bc611c51323b89b0f2e148e1}{%
+           family={Zou},
+           familyi={Z\bibinitperiod},
+           given={Yao},
+           giveni={Y\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=b3910fb581d0a570bdc7badb77c53fc6}{%
+           family={Xiang},
+           familyi={X\bibinitperiod},
+           given={Sheng},
+           giveni={S\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=30c0b883c47e4c73b965ae259a210062}{%
+           family={Jiang},
+           familyi={J\bibinitperiod},
+           given={Changjun},
+           giveni={C\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{publisher}{1}{%
+        {Springer}%
+      }
+      \strng{namehash}{b647e97fbd9f8f4ccb8562454525b1c9}
+      \strng{fullhash}{9f8684a50b4ec4facfe0966aade37d51}
+      \strng{bibnamehash}{b647e97fbd9f8f4ccb8562454525b1c9}
+      \strng{authorbibnamehash}{b647e97fbd9f8f4ccb8562454525b1c9}
+      \strng{authornamehash}{b647e97fbd9f8f4ccb8562454525b1c9}
+      \strng{authorfullhash}{9f8684a50b4ec4facfe0966aade37d51}
+      \field{sortinit}{C}
+      \field{sortinithash}{4d103a86280481745c9c897c925753c0}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Frontiers of Computer Science}
+      \field{title}{Graph neural networks for financial fraud detection: a review}
+      \field{volume}{19}
+      \field{year}{2025}
+      \field{pages}{199609}
+      \range{pages}{1}
+      \verb{doi}
+      \verb 10.1007/s11704-024-40474-y
+      \endverb
+    \endentry
+    \entry{Dumitrescu2022Anomaly}{article}{}
+      \name{author}{3}{}{%
+        {{un=0,uniquepart=base,hash=a705b9cbcb6305c7a2bfa582dc5878bb}{%
+           family={Dumitrescu},
+           familyi={D\bibinitperiod},
+           given={Bogdan},
+           giveni={B\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=d8c79c79242f07c86b3f9f92e6a39ba1}{%
+           family={Băltoiu},
+           familyi={B\bibinitperiod},
+           given={Andra},
+           giveni={A\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=403eb3c863b5ca13d847b7af77068910}{%
+           family={Budulan},
+           familyi={B\bibinitperiod},
+           given={Ştefania},
+           giveni={Ş\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{7ac86af1e93033dc23a47a7f248fe40f}
+      \strng{fullhash}{7ac86af1e93033dc23a47a7f248fe40f}
+      \strng{bibnamehash}{7ac86af1e93033dc23a47a7f248fe40f}
+      \strng{authorbibnamehash}{7ac86af1e93033dc23a47a7f248fe40f}
+      \strng{authornamehash}{7ac86af1e93033dc23a47a7f248fe40f}
+      \strng{authorfullhash}{7ac86af1e93033dc23a47a7f248fe40f}
+      \field{sortinit}{D}
+      \field{sortinithash}{6f385f66841fb5e82009dc833c761848}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{IEEE Access}
+      \field{title}{Anomaly Detection in Graphs of Bank Transactions for Anti Money Laundering Applications}
+      \field{volume}{10}
+      \field{year}{2022}
+      \field{pages}{47699\bibrangedash 47714}
+      \range{pages}{16}
+      \verb{doi}
+      \verb 10.1109/ACCESS.2022.3170467
+      \endverb
+      \keyw{Feature extraction;Anomaly detection;Task analysis;Robustness;Matrix decomposition;Linear programming;Anomaly detection;bank transactions;money laundering;graphs;egonet;random walk}
+    \endentry
+    \entry{Scalable_SemiSupervised_2024}{article}{}
+      \name{author}{5}{}{%
+        {{un=0,uniquepart=base,hash=60ef7a830d06c3f8c4a0dc024e71d5b3}{%
+           family={Karim},
+           familyi={K\bibinitperiod},
+           given={Md.\bibnamedelimi Rezaul},
+           giveni={M\bibinitperiod\bibinitdelim R\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=e7c3bde8b49df23a56b1c039cff09624}{%
+           family={Hermsen},
+           familyi={H\bibinitperiod},
+           given={Felix},
+           giveni={F\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=b48894d09f9ceaa4aa5a069cb7a9697f}{%
+           family={Chala},
+           familyi={C\bibinitperiod},
+           given={Sisay\bibnamedelima Adugna},
+           giveni={S\bibinitperiod\bibinitdelim A\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=bcb5a603ebe2a96e3d90479e6b9ed841}{%
+           family={De\bibnamedelima Perthuis},
+           familyi={D\bibinitperiod\bibinitdelim P\bibinitperiod},
+           given={Paola},
+           giveni={P\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=1e1e03564bd16977afadbef2d586ad9e}{%
+           family={Mandal},
+           familyi={M\bibinitperiod},
+           given={Avikarsha},
+           giveni={A\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{0e597b92aab15b23e64b2ef1bac79352}
+      \strng{fullhash}{b9e88d20e7d184ec728b93db4842444c}
+      \strng{bibnamehash}{0e597b92aab15b23e64b2ef1bac79352}
+      \strng{authorbibnamehash}{0e597b92aab15b23e64b2ef1bac79352}
+      \strng{authornamehash}{0e597b92aab15b23e64b2ef1bac79352}
+      \strng{authorfullhash}{b9e88d20e7d184ec728b93db4842444c}
+      \field{extraname}{1}
+      \field{sortinit}{K}
+      \field{sortinithash}{c02bf6bff1c488450c352b40f5d853ab}
+      \field{extradate}{1}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{IEEE Access}
+      \field{title}{Scalable Semi-Supervised Graph Learning Techniques for Anti Money Laundering}
+      \field{volume}{12}
+      \field{year}{2024}
+      \field{pages}{50012\bibrangedash 50029}
+      \range{pages}{18}
+      \verb{doi}
+      \verb 10.1109/ACCESS.2024.3383784
+      \endverb
+      \keyw{Topology;Reliability;Fraud;Data models;Vectors;Synthetic data;Semisupervised learning;Anti-money laundering;machine learning on graphs;graph embedding}
+    \endentry
+    \entry{Graph_Analytic_AML}{article}{}
+      \name{author}{5}{}{%
+        {{un=0,uniquepart=base,hash=60ef7a830d06c3f8c4a0dc024e71d5b3}{%
+           family={Karim},
+           familyi={K\bibinitperiod},
+           given={Md.\bibnamedelimi Rezaul},
+           giveni={M\bibinitperiod\bibinitdelim R\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=e7c3bde8b49df23a56b1c039cff09624}{%
+           family={Hermsen},
+           familyi={H\bibinitperiod},
+           given={Felix},
+           giveni={F\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=b48894d09f9ceaa4aa5a069cb7a9697f}{%
+           family={Chala},
+           familyi={C\bibinitperiod},
+           given={Sisay\bibnamedelima Adugna},
+           giveni={S\bibinitperiod\bibinitdelim A\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=bcb5a603ebe2a96e3d90479e6b9ed841}{%
+           family={De\bibnamedelima Perthuis},
+           familyi={D\bibinitperiod\bibinitdelim P\bibinitperiod},
+           given={Paola},
+           giveni={P\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=1e1e03564bd16977afadbef2d586ad9e}{%
+           family={Mandal},
+           familyi={M\bibinitperiod},
+           given={Avikarsha},
+           giveni={A\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{0e597b92aab15b23e64b2ef1bac79352}
+      \strng{fullhash}{b9e88d20e7d184ec728b93db4842444c}
+      \strng{bibnamehash}{0e597b92aab15b23e64b2ef1bac79352}
+      \strng{authorbibnamehash}{0e597b92aab15b23e64b2ef1bac79352}
+      \strng{authornamehash}{0e597b92aab15b23e64b2ef1bac79352}
+      \strng{authorfullhash}{b9e88d20e7d184ec728b93db4842444c}
+      \field{extraname}{2}
+      \field{sortinit}{K}
+      \field{sortinithash}{c02bf6bff1c488450c352b40f5d853ab}
+      \field{extradate}{2}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{IEEE Access}
+      \field{title}{Scalable Semi-Supervised Graph Learning Techniques for Anti Money Laundering}
+      \field{volume}{12}
+      \field{year}{2024}
+      \field{pages}{50012\bibrangedash 50029}
+      \range{pages}{18}
+      \verb{doi}
+      \verb 10.1109/ACCESS.2024.3383784
+      \endverb
+      \keyw{Topology;Reliability;Fraud;Data models;Vectors;Synthetic data;Semisupervised learning;Anti-money laundering;machine learning on graphs;graph embedding}
+    \endentry
+    \entry{Weighted_HITS_2024}{inproceedings}{}
+      \name{author}{3}{}{%
+        {{un=0,uniquepart=base,hash=785f4ddcc91a9f0bb5e78f5c2bfc2df8}{%
+           family={El-Kilany},
+           familyi={E\bibinithyphendelim K\bibinitperiod},
+           given={Ayman},
+           giveni={A\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=aa3e7d04fab834a85733b36067bce822}{%
+           family={Ayoub},
+           familyi={A\bibinitperiod},
+           given={Alia\bibnamedelima Magdy},
+           giveni={A\bibinitperiod\bibinitdelim M\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=eb25fb8db71ed5dce236add9eec1968d}{%
+           family={El\bibnamedelima Kadi},
+           familyi={E\bibinitperiod\bibinitdelim K\bibinitperiod},
+           given={Hatem\bibnamedelima Mohamed},
+           giveni={H\bibinitperiod\bibinitdelim M\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{organization}{1}{%
+        {IEEE}%
+      }
+      \strng{namehash}{7322989be05fde1a6d3fd0ccae53b9f2}
+      \strng{fullhash}{7322989be05fde1a6d3fd0ccae53b9f2}
+      \strng{bibnamehash}{7322989be05fde1a6d3fd0ccae53b9f2}
+      \strng{authorbibnamehash}{7322989be05fde1a6d3fd0ccae53b9f2}
+      \strng{authornamehash}{7322989be05fde1a6d3fd0ccae53b9f2}
+      \strng{authorfullhash}{7322989be05fde1a6d3fd0ccae53b9f2}
+      \field{sortinit}{K}
+      \field{sortinithash}{c02bf6bff1c488450c352b40f5d853ab}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{booktitle}{2024 5th International Conference on Artificial Intelligence, Robotics and Control (AIRC)}
+      \field{title}{Detecting Suspicious Customers in Money Laundering Activities Using Weighted HITS Algorithm}
+      \field{year}{2024}
+      \field{pages}{112\bibrangedash 117}
+      \range{pages}{6}
+      \verb{doi}
+      \verb 10.1109/AIRC61399.2024.10672043
+      \endverb
+    \endentry
+    \entry{LD_Volume_GD_P}{article}{}
+      \name{author}{3}{}{%
+        {{un=0,uniquepart=base,hash=3d8da4f6b9f6c0039b4edfa28c2de467}{%
+           family={Levi},
+           familyi={L\bibinitperiod},
+           given={M.},
+           giveni={M\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=db9f77afb4f7405da833cd3d5a48ba69}{%
+           family={Reuter},
+           familyi={R\bibinitperiod},
+           given={P.},
+           giveni={P\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=0243a218f8b2382269736a8a856c83d0}{%
+           family={Halliday},
+           familyi={H\bibinitperiod},
+           given={T.},
+           giveni={T\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{9259691217449780e5566d6ef9ef949e}
+      \strng{fullhash}{9259691217449780e5566d6ef9ef949e}
+      \strng{bibnamehash}{9259691217449780e5566d6ef9ef949e}
+      \strng{authorbibnamehash}{9259691217449780e5566d6ef9ef949e}
+      \strng{authornamehash}{9259691217449780e5566d6ef9ef949e}
+      \strng{authorfullhash}{9259691217449780e5566d6ef9ef949e}
+      \field{sortinit}{L}
+      \field{sortinithash}{7c47d417cecb1f4bd38d1825c427a61a}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Crime, Law and Social Change}
+      \field{number}{2}
+      \field{title}{Can the {AML} system be evaluated without better data?}
+      \field{volume}{69}
+      \field{year}{2018}
+      \field{pages}{307\bibrangedash 328}
+      \range{pages}{22}
+      \verb{doi}
+      \verb 10.1007/s10611-017-9757-4
+      \endverb
+    \endentry
+    \entry{BOND_NeurIPS_2022}{inproceedings}{}
+      \name{author}{15}{}{%
+        {{un=0,uniquepart=base,hash=f571f680e88ddf38933ab77c8468c9c8}{%
+           family={Liu},
+           familyi={L\bibinitperiod},
+           given={Kay},
+           giveni={K\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=be178b5f76d063a281c4d24340193c3e}{%
+           family={Dou},
+           familyi={D\bibinitperiod},
+           given={Yingtong},
+           giveni={Y\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=ba51490fdfee4e053d199f28e82dad4f}{%
+           family={Zhao},
+           familyi={Z\bibinitperiod},
+           given={Yue},
+           giveni={Y\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=b232f9e45e9310422a9f84d9c451ddc9}{%
+           family={Ding},
+           familyi={D\bibinitperiod},
+           given={Xueying},
+           giveni={X\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=77c5155ec6f73594cfa4271056f777be}{%
+           family={Hu},
+           familyi={H\bibinitperiod},
+           given={Xiyang},
+           giveni={X\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=55aeea3ab195332f854e2d1bc1203713}{%
+           family={Zhang},
+           familyi={Z\bibinitperiod},
+           given={Ruitong},
+           giveni={R\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=d3335d94b582e67ccddc0c9bb6ee47f0}{%
+           family={Ding},
+           familyi={D\bibinitperiod},
+           given={Kaize},
+           giveni={K\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=92f63bb2ef66300004ddad1506fbac54}{%
+           family={Chen},
+           familyi={C\bibinitperiod},
+           given={Canyu},
+           giveni={C\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=a7a55881cb261787fefdc7f2311dab03}{%
+           family={Peng},
+           familyi={P\bibinitperiod},
+           given={Hao},
+           giveni={H\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=b7e59a821f2474127e14134fb2309373}{%
+           family={Shu},
+           familyi={S\bibinitperiod},
+           given={Kai},
+           giveni={K\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=48972a9b89e478f69f1b1e95205c6278}{%
+           family={Sun},
+           familyi={S\bibinitperiod},
+           given={Lichao},
+           giveni={L\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=e65a1a296c495b084e18c6871049b59e}{%
+           family={Li},
+           familyi={L\bibinitperiod},
+           given={Jundong},
+           giveni={J\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=6bb1255b92acecb8904d63350043a8f6}{%
+           family={Chen},
+           familyi={C\bibinitperiod},
+           given={George\bibnamedelima H.},
+           giveni={G\bibinitperiod\bibinitdelim H\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=fe67566b4c6dbc3d7ab8a72bbf04cf01}{%
+           family={Jia},
+           familyi={J\bibinitperiod},
+           given={Zhihao},
+           giveni={Z\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=ed7b2de2f08bfa6638d5d174d55d839b}{%
+           family={Yu},
+           familyi={Y\bibinitperiod},
+           given={Philip\bibnamedelima S.},
+           giveni={P\bibinitperiod\bibinitdelim S\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{location}{1}{%
+        {New Orleans, LA, USA}%
+      }
+      \list{publisher}{1}{%
+        {Curran Associates Inc.}%
+      }
+      \strng{namehash}{5aa1fe6a23cf885eb8fa646a72e024a2}
+      \strng{fullhash}{27ec8dcef0c5417067306be224643f0e}
+      \strng{bibnamehash}{5aa1fe6a23cf885eb8fa646a72e024a2}
+      \strng{authorbibnamehash}{5aa1fe6a23cf885eb8fa646a72e024a2}
+      \strng{authornamehash}{5aa1fe6a23cf885eb8fa646a72e024a2}
+      \strng{authorfullhash}{27ec8dcef0c5417067306be224643f0e}
+      \field{sortinit}{L}
+      \field{sortinithash}{7c47d417cecb1f4bd38d1825c427a61a}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{booktitle}{Proceedings of the 36th International Conference on Neural Information Processing Systems}
+      \field{isbn}{9781713871088}
+      \field{series}{NIPS '22}
+      \field{title}{BOND: benchmarking unsupervised outlier node detection on static attributed graphs}
+      \field{year}{2022}
+    \endentry
+    \entry{GNN_Fraud_Review}{article}{}
+      \name{author}{2}{}{%
+        {{un=0,uniquepart=base,hash=077e34664034f5d61d3f2c917ca98ec6}{%
+           family={Motie},
+           familyi={M\bibinitperiod},
+           given={S.},
+           giveni={S\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=8fd771fa87e53989cc3f896448b5c7bf}{%
+           family={Raahemi},
+           familyi={R\bibinitperiod},
+           given={B.},
+           giveni={B\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{122a11eabdf8bdc469fcff620f2938ea}
+      \strng{fullhash}{122a11eabdf8bdc469fcff620f2938ea}
+      \strng{bibnamehash}{122a11eabdf8bdc469fcff620f2938ea}
+      \strng{authorbibnamehash}{122a11eabdf8bdc469fcff620f2938ea}
+      \strng{authornamehash}{122a11eabdf8bdc469fcff620f2938ea}
+      \strng{authorfullhash}{122a11eabdf8bdc469fcff620f2938ea}
+      \field{sortinit}{M}
+      \field{sortinithash}{4625c616857f13d17ce56f7d4f97d451}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{issn}{0957-4174}
+      \field{journaltitle}{Expert Systems with Applications}
+      \field{title}{Financial Fraud Detection Using Graph Neural Networks: A Systematic Review}
+      \field{volume}{240}
+      \field{year}{2024}
+      \field{pages}{122156}
+      \range{pages}{1}
+      \verb{doi}
+      \verb 10.1016/j.eswa.2023.122156
+      \endverb
+    \endentry
+    \entry{LD_Traditional_Fail}{article}{}
+      \name{author}{5}{}{%
+        {{un=0,uniquepart=base,hash=5ccc86a2668b6fe580f8fa8de7fcef4e}{%
+           family={Ngai},
+           familyi={N\bibinitperiod},
+           given={E.W.T.},
+           giveni={E\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=427576fb2e392193d9635397ae50a1e8}{%
+           family={Hu},
+           familyi={H\bibinitperiod},
+           given={Yong},
+           giveni={Y\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=ab13c680d5d49d66a3c6e98917c217c8}{%
+           family={Wong},
+           familyi={W\bibinitperiod},
+           given={Y.H.},
+           giveni={Y\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=2189310eee451198a8ffc2b7cce1a23c}{%
+           family={Chen},
+           familyi={C\bibinitperiod},
+           given={Yijun},
+           giveni={Y\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=e5c54a0c99fb2cc8beeaeaed5a3349c8}{%
+           family={Sun},
+           familyi={S\bibinitperiod},
+           given={Xin},
+           giveni={X\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{df3ea2fa6f3633e805e46d29a00bdb9b}
+      \strng{fullhash}{e104bbf3cb5e18f54f6d3bd29a754a7d}
+      \strng{bibnamehash}{df3ea2fa6f3633e805e46d29a00bdb9b}
+      \strng{authorbibnamehash}{df3ea2fa6f3633e805e46d29a00bdb9b}
+      \strng{authornamehash}{df3ea2fa6f3633e805e46d29a00bdb9b}
+      \strng{authorfullhash}{e104bbf3cb5e18f54f6d3bd29a754a7d}
+      \field{sortinit}{N}
+      \field{sortinithash}{22369a73d5f88983a108b63f07f37084}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Decision Support Systems}
+      \field{number}{3}
+      \field{title}{The application of data mining techniques in financial fraud detection: A classification framework and an academic review of literature}
+      \field{volume}{50}
+      \field{year}{2011}
+      \field{pages}{559\bibrangedash 569}
+      \range{pages}{11}
+      \verb{doi}
+      \verb 10.1016/j.dss.2010.08.006
+      \endverb
+    \endentry
+    \entry{Oliveira_2025}{article}{}
+      \name{author}{3}{}{%
+        {{un=0,uniquepart=base,hash=6c2c2b7f92ca869ededdf539962b4a78}{%
+           family={Oliveira},
+           familyi={O\bibinitperiod},
+           given={Rodrigo\bibnamedelimb Marcel\bibnamedelima Araujo},
+           giveni={R\bibinitperiod\bibinitdelim M\bibinitperiod\bibinitdelim A\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=122055bf88b82ba1aa3d5a497329f0f3}{%
+           family={Sant'Anna},
+           familyi={S\bibinitperiod},
+           given={Angelo\bibnamedelimb Marcio\bibnamedelima Oliveira},
+           giveni={A\bibinitperiod\bibinitdelim M\bibinitperiod\bibinitdelim O\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=0da7611c1709e3edca71ff7b63c5c0ff}{%
+           family={Ferreira},
+           familyi={F\bibinitperiod},
+           given={Paulo\bibnamedelima Henrique},
+           giveni={P\bibinitperiod\bibinitdelim H\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{publisher}{1}{%
+        {Elsevier}%
+      }
+      \strng{namehash}{60264cb031650e14e297098ed779afba}
+      \strng{fullhash}{60264cb031650e14e297098ed779afba}
+      \strng{bibnamehash}{60264cb031650e14e297098ed779afba}
+      \strng{authorbibnamehash}{60264cb031650e14e297098ed779afba}
+      \strng{authornamehash}{60264cb031650e14e297098ed779afba}
+      \strng{authorfullhash}{60264cb031650e14e297098ed779afba}
+      \field{sortinit}{O}
+      \field{sortinithash}{2cd7140a07aea5341f9e2771efe90aae}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{issn}{2666-2817}
+      \field{journaltitle}{Forensic Science International: Digital Investigation}
+      \field{title}{Complex networks-based anomaly detection for financial transactions in anti-money laundering}
+      \field{volume}{55}
+      \field{year}{2025}
+      \field{pages}{302005}
+      \range{pages}{1}
+      \verb{doi}
+      \verb 10.1016/j.fsidi.2025.302005
+      \endverb
+    \endentry
+    \entry{Pix_Supply_Chain}{article}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=2f2bb2ff8ad887fe6d8e0c0338ecc8bf}{%
+           family={SIEM},
+           familyi={S\bibinitperiod},
+           given={Clavis},
+           giveni={C\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{2f2bb2ff8ad887fe6d8e0c0338ecc8bf}
+      \strng{fullhash}{2f2bb2ff8ad887fe6d8e0c0338ecc8bf}
+      \strng{bibnamehash}{2f2bb2ff8ad887fe6d8e0c0338ecc8bf}
+      \strng{authorbibnamehash}{2f2bb2ff8ad887fe6d8e0c0338ecc8bf}
+      \strng{authornamehash}{2f2bb2ff8ad887fe6d8e0c0338ecc8bf}
+      \strng{authorfullhash}{2f2bb2ff8ad887fe6d8e0c0338ecc8bf}
+      \field{sortinit}{S}
+      \field{sortinithash}{b164b07b29984b41daf1e85279fbc5ab}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{Ataque ao sistema Pix: entenda o maior roubo cibernético do sistema financeiro nacional}
+      \field{year}{2025}
+    \endentry
+    \entry{LD_Stages_Topology}{inproceedings}{}
+      \name{author}{6}{}{%
+        {{un=0,uniquepart=base,hash=c3f7dcce9848cfad0b38e599fb2bdab4}{%
+           family={Soltani},
+           familyi={S\bibinitperiod},
+           given={Reza},
+           giveni={R\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=50ff229ac49c0761be2947783f4bd0c1}{%
+           family={Nguyen},
+           familyi={N\bibinitperiod},
+           given={Uyen\bibnamedelima Trang},
+           giveni={U\bibinitperiod\bibinitdelim T\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=d9da4a23ca804cbf6aff5760349ec643}{%
+           family={Yang},
+           familyi={Y\bibinitperiod},
+           given={Yang},
+           giveni={Y\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=6b5fdb74fb4d87a92493c500ef9998fa}{%
+           family={Faghani},
+           familyi={F\bibinitperiod},
+           given={Mohammad},
+           giveni={M\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=18f7791a5e2f8d20872b8eedabcbb7a0}{%
+           family={Yagoub},
+           familyi={Y\bibinitperiod},
+           given={Alaa},
+           giveni={A\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=1fb5ef5bca9b4cc262d45d2efa1fe51c}{%
+           family={An},
+           familyi={A\bibinitperiod},
+           given={Aijun},
+           giveni={A\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{d81550a6946a73fdd4078d2c4cc13cc2}
+      \strng{fullhash}{7e635c8a9dd39a18ad9ecfb6b168c78d}
+      \strng{bibnamehash}{d81550a6946a73fdd4078d2c4cc13cc2}
+      \strng{authorbibnamehash}{d81550a6946a73fdd4078d2c4cc13cc2}
+      \strng{authornamehash}{d81550a6946a73fdd4078d2c4cc13cc2}
+      \strng{authorfullhash}{7e635c8a9dd39a18ad9ecfb6b168c78d}
+      \field{sortinit}{S}
+      \field{sortinithash}{b164b07b29984b41daf1e85279fbc5ab}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{booktitle}{2016 IEEE 7th Annual Ubiquitous Computing, Electronics and Mobile Communication Conference (UEMCON)}
+      \field{title}{A new algorithm for money laundering detection based on structural similarity}
+      \field{year}{2016}
+      \field{pages}{1\bibrangedash 7}
+      \range{pages}{7}
+      \verb{doi}
+      \verb 10.1109/UEMCON.2016.7777919
+      \endverb
+      \keyw{Receivers;Topology;Clustering methods;Government;Clustering algorithms;Network topology;Money laundering;money laundering detection;graph theory;structural similarity}
+    \endentry
+    \entry{Louvain_Leiden_2019}{article}{}
+      \name{author}{3}{}{%
+        {{un=0,uniquepart=base,hash=e731fbbe2c27026702f31ffd2f3caffd}{%
+           family={Traag},
+           familyi={T\bibinitperiod},
+           given={V.},
+           giveni={V\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=3d02594967691421684117371c8beabc}{%
+           family={Waltman},
+           familyi={W\bibinitperiod},
+           given={L.},
+           giveni={L\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=994b93c88bd25e51c7ed58e11eb69f12}{%
+           family={Eck},
+           familyi={E\bibinitperiod},
+           given={Nees\bibnamedelima Jan},
+           giveni={N\bibinitperiod\bibinitdelim J\bibinitperiod},
+           givenun=0,
+           prefix={van},
+           prefixi={v\bibinitperiod},
+           prefixun=0}}%
+      }
+      \strng{namehash}{3c3590376a80e9d9630ff5ec624bce3f}
+      \strng{fullhash}{3c3590376a80e9d9630ff5ec624bce3f}
+      \strng{bibnamehash}{3c3590376a80e9d9630ff5ec624bce3f}
+      \strng{authorbibnamehash}{3c3590376a80e9d9630ff5ec624bce3f}
+      \strng{authornamehash}{3c3590376a80e9d9630ff5ec624bce3f}
+      \strng{authorfullhash}{3c3590376a80e9d9630ff5ec624bce3f}
+      \field{sortinit}{T}
+      \field{sortinithash}{9af77f0292593c26bde9a56e688eaee9}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Scientific Reports}
+      \field{month}{03}
+      \field{title}{From Louvain to Leiden: guaranteeing well-connected communities}
+      \field{volume}{9}
+      \field{year}{2019}
+      \field{pages}{5233}
+      \range{pages}{1}
+      \verb{doi}
+      \verb 10.1038/s41598-019-41695-z
+      \endverb
+    \endentry
+    \entry{Weirdnodes_2025}{article}{}
+      \name{author}{7}{}{%
+        {{un=0,uniquepart=base,hash=96da7db49c2f1365ab1a250d772d7a64}{%
+           family={Vilella},
+           familyi={V\bibinitperiod},
+           given={Salvatore},
+           giveni={S\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=73398e5b58b5bead090bbd170c54bdf3}{%
+           family={Capozzi},
+           familyi={C\bibinitperiod},
+           given={Arthur},
+           giveni={A\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=ec68c3f983d4944046a9e815eee970af}{%
+           family={Fornasiero},
+           familyi={F\bibinitperiod},
+           given={Marco},
+           giveni={M\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=ab1f56b764dde1c32284641944aaaa93}{%
+           family={Moncalvo},
+           familyi={M\bibinitperiod},
+           given={Dario},
+           giveni={D\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=cb1ff8c01f0b5df821749bced3fdf70e}{%
+           family={Ricci},
+           familyi={R\bibinitperiod},
+           given={Valeria},
+           giveni={V\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=c5f310e17b9f34b47418e07d8785c902}{%
+           family={Ronchiadin},
+           familyi={R\bibinitperiod},
+           given={Silvia},
+           giveni={S\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=002f8836591a9380a775f1034433b3ef}{%
+           family={Ruffo},
+           familyi={R\bibinitperiod},
+           given={Giancarlo},
+           giveni={G\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{publisher}{1}{%
+        {Springer}%
+      }
+      \strng{namehash}{a339e757350c12d0d70b132a9f194ebe}
+      \strng{fullhash}{56af86ac6337dd5b7ad0a8250bcec43e}
+      \strng{bibnamehash}{a339e757350c12d0d70b132a9f194ebe}
+      \strng{authorbibnamehash}{a339e757350c12d0d70b132a9f194ebe}
+      \strng{authornamehash}{a339e757350c12d0d70b132a9f194ebe}
+      \strng{authorfullhash}{56af86ac6337dd5b7ad0a8250bcec43e}
+      \field{sortinit}{V}
+      \field{sortinithash}{afb52128e5b4dc4b843768c0113d673b}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Applied Network Science}
+      \field{title}{Weirdnodes: Centrality-based anomaly detection on temporal networks for the anti-financial crime domain}
+      \field{volume}{10}
+      \field{year}{2025}
+      \field{pages}{14}
+      \range{pages}{1}
+      \verb{doi}
+      \verb 10.1007/s41109-025-00702-1
+      \endverb
+    \endentry
+  \enddatalist
+\endrefsection
+\endinput
+
