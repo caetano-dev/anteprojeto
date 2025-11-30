@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.25 (TeX Live 2023/Debian) (preloaded format=pdflatex 2025.11.24)  30 NOV 2025 13:25
+This is pdfTeX, Version 3.141592653-2.6-1.40.25 (TeX Live 2023/Debian) (preloaded format=pdflatex 2025.11.24)  30 NOV 2025 13:30
 entering extended mode
  restricted \write18 enabled.
  %&-line parsing enabled.
@@ -918,11 +918,11 @@ Package logreq Info: Writing requests to 'main.run.xml'.
 
  ) 
 Here is how much of TeX's memory you used:
- 22243 strings out of 475648
- 388155 string characters out of 5783881
- 1947975 words of memory out of 5000000
- 43907 multiletter control sequences out of 15000+600000
- 601447 words of font info for 141 fonts, out of 8000000 for 9000
+ 22227 strings out of 475648
+ 387658 string characters out of 5783881
+ 1950975 words of memory out of 5000000
+ 43887 multiletter control sequences out of 15000+600000
+ 601613 words of font info for 143 fonts, out of 8000000 for 9000
  266 hyphenation exceptions out of 8191
  84i,9n,95p,1497b,3967s stack positions out of 10000i,1000n,20000p,200000b,200000s
 </usr/share/texmf/fonts/type1/public/lm/lmbx10.pfb></usr/share/texmf/fonts/ty
@@ -931,10 +931,10 @@ sr/share/texmf/fonts/type1/public/lm/lmmi7.pfb></usr/share/texmf/fonts/type1/pu
 blic/lm/lmr10.pfb></usr/share/texmf/fonts/type1/public/lm/lmr12.pfb></usr/share
 /texmf/fonts/type1/public/lm/lmri10.pfb></usr/share/texmf/fonts/type1/public/lm
 /lmtt10.pfb>
-Output written on main.pdf (9 pages, 230088 bytes).
+Output written on main.pdf (9 pages, 230234 bytes).
 PDF statistics:
- 325 PDF objects out of 1000 (max. 8388607)
- 291 compressed objects within 3 object streams
+ 302 PDF objects out of 1000 (max. 8388607)
+ 268 compressed objects within 3 object streams
  48 named destinations out of 1000 (max. 500000)
  23158 words of extra memory for PDF output out of 24883 (max. 10000000)
 

@@ -19,16 +19,6 @@
 
 \refsection{0}
   \datalist[entry]{nty/global//global/global}
-    \entry{Pix_Risk}{article}{}
-      \field{sortinit}{5}
-      \field{sortinithash}{20e9b4b0b173788c5dace24730f47d8c}
-      \field{extradatescope}{labelyear}
-      \field{labeldatesource}{}
-      \field{labeltitlesource}{title}
-      \field{journaltitle}{Poder360}
-      \field{title}{5 anos de Pix: ataques cibernéticos disparam e BC corre contra o crime}
-      \field{year}{2025}
-    \endentry
     \entry{comparativeBitcoin}{inproceedings}{}
       \name{author}{3}{}{%
         {{un=0,uniquepart=base,hash=53e68018c2c8365d9e333c5491495a09}{%
@@ -247,6 +237,43 @@
       \verb 10.1007/s11704-024-40474-y
       \endverb
     \endentry
+    \entry{Pix_Supply_Chain}{article}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=118bfeab5c9879216209b91be3969342}{%
+           family={{Clavis Segurança da Informação}},
+           familyi={C\bibinitperiod}}}%
+      }
+      \list{organization}{1}{%
+        {Clavis Segurança da Informação}%
+      }
+      \strng{namehash}{118bfeab5c9879216209b91be3969342}
+      \strng{fullhash}{118bfeab5c9879216209b91be3969342}
+      \strng{bibnamehash}{118bfeab5c9879216209b91be3969342}
+      \strng{authorbibnamehash}{118bfeab5c9879216209b91be3969342}
+      \strng{authornamehash}{118bfeab5c9879216209b91be3969342}
+      \strng{authorfullhash}{118bfeab5c9879216209b91be3969342}
+      \field{sortinit}{C}
+      \field{sortinithash}{4d103a86280481745c9c897c925753c0}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{day}{4}
+      \field{month}{7}
+      \field{title}{Ataque ao sistema Pix: entenda o maior roubo cibernético do sistema financeiro nacional}
+      \field{urlday}{30}
+      \field{urlmonth}{11}
+      \field{urlyear}{2025}
+      \field{year}{2025}
+      \field{dateera}{ce}
+      \field{urldateera}{ce}
+      \verb{urlraw}
+      \verb https://clavis.com.br/blog/ataque-ao-sistema-pix-2025/
+      \endverb
+      \verb{url}
+      \verb https://clavis.com.br/blog/ataque-ao-sistema-pix-2025/
+      \endverb
+    \endentry
     \entry{Dumitrescu2022Anomaly}{article}{}
       \name{author}{3}{}{%
         {{un=0,uniquepart=base,hash=a705b9cbcb6305c7a2bfa582dc5878bb}{%
@@ -290,6 +317,52 @@
       \verb 10.1109/ACCESS.2022.3170467
       \endverb
       \keyw{Feature extraction;Anomaly detection;Task analysis;Robustness;Matrix decomposition;Linear programming;Anomaly detection;bank transactions;money laundering;graphs;egonet;random walk}
+    \endentry
+    \entry{Pix_Risk}{article}{}
+      \name{author}{2}{}{%
+        {{un=0,uniquepart=base,hash=56e8a9d2b9243647c4013809586883c2}{%
+           family={Ferrari},
+           familyi={F\bibinitperiod},
+           given={Hamilton},
+           giveni={H\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=57a266220e6c6754dc1c347ad279bef6}{%
+           family={Kafruni},
+           familyi={K\bibinitperiod},
+           given={Simone},
+           giveni={S\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{organization}{1}{%
+        {Poder360}%
+      }
+      \strng{namehash}{61574a4503d095bbdc3222367e15f713}
+      \strng{fullhash}{61574a4503d095bbdc3222367e15f713}
+      \strng{bibnamehash}{61574a4503d095bbdc3222367e15f713}
+      \strng{authorbibnamehash}{61574a4503d095bbdc3222367e15f713}
+      \strng{authornamehash}{61574a4503d095bbdc3222367e15f713}
+      \strng{authorfullhash}{61574a4503d095bbdc3222367e15f713}
+      \field{sortinit}{F}
+      \field{sortinithash}{2638baaa20439f1b5a8f80c6c08a13b4}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{day}{16}
+      \field{month}{11}
+      \field{title}{5 anos de Pix: ataques cibernéticos disparam e BC corre contra o crime}
+      \field{urlday}{30}
+      \field{urlmonth}{11}
+      \field{urlyear}{2025}
+      \field{year}{2025}
+      \field{dateera}{ce}
+      \field{urldateera}{ce}
+      \verb{urlraw}
+      \verb https://www.poder360.com.br/poder-economia/5-anos-de-pix-ataques-ciberneticos-disparam-e-bc-corre-contra-o-crime/
+      \endverb
+      \verb{url}
+      \verb https://www.poder360.com.br/poder-economia/5-anos-de-pix-ataques-ciberneticos-disparam-e-bc-corre-contra-o-crime/
+      \endverb
     \endentry
     \entry{Scalable_SemiSupervised_2024}{article}{}
       \name{author}{5}{}{%
@@ -753,30 +826,6 @@
       \verb{doi}
       \verb 10.1016/j.fsidi.2025.302005
       \endverb
-    \endentry
-    \entry{Pix_Supply_Chain}{article}{}
-      \name{author}{1}{}{%
-        {{un=0,uniquepart=base,hash=2f2bb2ff8ad887fe6d8e0c0338ecc8bf}{%
-           family={SIEM},
-           familyi={S\bibinitperiod},
-           given={Clavis},
-           giveni={C\bibinitperiod},
-           givenun=0}}%
-      }
-      \strng{namehash}{2f2bb2ff8ad887fe6d8e0c0338ecc8bf}
-      \strng{fullhash}{2f2bb2ff8ad887fe6d8e0c0338ecc8bf}
-      \strng{bibnamehash}{2f2bb2ff8ad887fe6d8e0c0338ecc8bf}
-      \strng{authorbibnamehash}{2f2bb2ff8ad887fe6d8e0c0338ecc8bf}
-      \strng{authornamehash}{2f2bb2ff8ad887fe6d8e0c0338ecc8bf}
-      \strng{authorfullhash}{2f2bb2ff8ad887fe6d8e0c0338ecc8bf}
-      \field{sortinit}{S}
-      \field{sortinithash}{b164b07b29984b41daf1e85279fbc5ab}
-      \field{extradatescope}{labelyear}
-      \field{labeldatesource}{}
-      \field{labelnamesource}{author}
-      \field{labeltitlesource}{title}
-      \field{title}{Ataque ao sistema Pix: entenda o maior roubo cibernético do sistema financeiro nacional}
-      \field{year}{2025}
     \endentry
     \entry{LD_Stages_Topology}{inproceedings}{}
       \name{author}{6}{}{%
