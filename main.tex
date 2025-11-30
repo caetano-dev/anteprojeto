@@ -20,11 +20,6 @@
 
 \usepackage[backend=biber, style=abnt, sorting=nty, backref=true]{biblatex}
 
-\DefineBibliographyStrings{portuguese}{
-  backrefpage = {Citado na página},
-  backrefpages = {Citado nas páginas},
-}
-
 \begin{filecontents}{\jobname.bib}
 @article{LD_Global_Scale,
   author={Karim, Md. Rezaul and Hermsen, Felix and Chala, Sisay Adugna and De Perthuis, Paola and Mandal, Avikarsha},
@@ -87,16 +82,22 @@ series = {ICMLT '20}
   author  = {Ngai, E.W.T. and Hu, Yong and Wong, Y.H. and Chen, Yijun and Sun, Xin}
 }
 
-@article{Pix_Risk,
-    title={5 anos de Pix: ataques cibernéticos disparam e BC corre contra o crime},
-    journal={Poder360},
-    year={2025},
+@online{Pix_Risk,
+  author   = {Hamilton Ferrari and Simone Kafruni},
+  title    = {5 anos de Pix: ataques cibernéticos disparam e BC corre contra o crime},
+  url      = {https://www.poder360.com.br/poder-economia/5-anos-de-pix-ataques-ciberneticos-disparam-e-bc-corre-contra-o-crime/},
+  organization = {Poder360},
+  date     = {2025-11-16},
+  urldate  = {2025-11-30}
 }
 
-@article{Pix_Supply_Chain,
-    title={Ataque ao sistema Pix: entenda o maior roubo cibernético do sistema financeiro nacional},
-    author={Clavis SIEM},
-    year={2025},
+@online{Pix_Supply_Chain,
+    author       = {{Clavis Segurança da Informação}},
+    title        = {Ataque ao sistema Pix: entenda o maior roubo cibernético do sistema financeiro nacional},
+    url          = {https://clavis.com.br/blog/ataque-ao-sistema-pix-2025/},
+    organization = {Clavis Segurança da Informação},
+    date         = {2025-07-04},
+    urldate      = {2025-11-30}
 }
 
 @article{Graph_Analytic_AML,
@@ -212,11 +213,17 @@ doi = {10.1038/s41598-019-41695-z}
 }
 
 @inproceedings{Altman2023Realistic,
-author = {Altman, Erik and Blanusa, Jovan and Niederhäusern, Luc and Egressy, Beni and Anghel, Andreea and Atasu, Kubilay},
+author = {Altman, Erik and Blanu\v{s}a, Jovan and von Niederh\"{a}usern, Luc and Egressy, B\'{e}ni and Anghel, Andreea and Atasu, Kubilay},
+title = {Realistic synthetic financial transactions for anti-money laundering models},
 year = {2023},
-month = {12},
-pages = {},
-title = {Realistic Synthetic Financial Transactions for Anti-Money Laundering Models}
+publisher = {Curran Associates Inc.},
+address = {Red Hook, NY, USA},
+abstract = {With the widespread digitization of finance and the increasing popularity of cryptocurrencies, the sophistication of fraud schemes devised by cybercriminals is growing. Money laundering - the movement of illicit funds to conceal their origins - can cross bank and national boundaries, producing complex transaction patterns. The UN estimates 2-5\% of global GDP or $0.8 - $2.0 trillion dollars are laundered globally each year. Unfortunately, real data to train machine learning models to detect laundering is generally not available, and previous synthetic data generators have had significant shortcomings. A realistic, standardized, publicly-available benchmark is needed for comparing models and for the advancement of the area. To this end, this paper contributes a synthetic financial transaction dataset generator and a set of synthetically generated AML (Anti-Money Laundering) datasets. We have calibrated this agent-based generator to match real transactions as closely as possible and made the datasets public. We describe the generator in detail and demonstrate how the datasets generated can help compare different machine learning models in terms of their AML abilities. In a key way, using synthetic data in these comparisons can be even better than using real data: the ground truth labels are complete, whilst many laundering transactions in real data are never detected.},
+booktitle = {Proceedings of the 37th International Conference on Neural Information Processing Systems},
+articleno = {1300},
+numpages = {24},
+location = {New Orleans, LA, USA},
+series = {NIPS '23}
 }
 
 @inproceedings{Weighted_HITS_2024,
@@ -366,27 +373,6 @@ Para viabilizar o treinamento e a avaliação desses modelos complexos em um dom
 \subsection{Benchmarking e Avaliação}
 
 Para garantir uma comparação justa entre métodos clássicos e baseados em IA, o estudo "BOND" de \textcite{BOND_NeurIPS_2022} estabelece um \textit{framework} rigoroso para a detecção de outliers em grafos. Embora focado em métodos não supervisionados, o trabalho é essencial por distinguir entre anomalias estruturais (foco das GNNs) e anomalias contextuais (foco dos métodos clássicos). O estudo destaca que a eficácia de um algoritmo depende intrinsecamente do tipo de outlier predominante no \textit{dataset}, fornecendo a base teórica para a análise comparativa das métricas de desempenho (AUPR, F1-Score) que serão utilizadas na Fase IV deste projeto.
-
-\subsection{Análise Comparativa dos Trabalhos}
-
-A Tabela \ref{tab:revisao_bibliografica} resume as principais contribuições dos artigos analisados, categorizando-os por foco metodológico e técnica principal. A análise conjunta destes trabalhos evidencia a robustez da metodologia proposta: ela une a interpretabilidade dos métodos clássicos (Dumitrescu et al., Vilella et al.) com a potência das GNNs (Cheng et al.), sustentada por dados de alta qualidade (Altman et al.) e avaliada sob protocolos rigorosos (Liu et al.).
-
-\begin{table}[h!]
-\centering
-\caption{Resumo comparativo das obras relacionadas.}
-\label{tab:revisao_bibliografica}
-\resizebox{\textwidth}{!}{%
-\begin{tabular}{|l|l|l|l|}
-\hline
-\textbf{Referência} & \textbf{Foco Principal} & \textbf{Técnica Principal} & \textbf{Contribuição para o Projeto} \\ \hline
-Dumitrescu et al. (2022) \cite{Dumitrescu2022Anomaly} & Baseline Clássico & Reduced Egonets + Isolation Forest & Define as features topológicas manuais para a Fase II (sem IA). \\ \hline
-Vilella et al. (2025) \cite{Weirdnodes_2025} & Redes Temporais & Centralidade (PageRank, Strength) & Valida o uso de métricas de centralidade para ranqueamento temporal. \\ \hline
-Cheng et al. (2025) \cite{GNN_Complex_Patterns} & Revisão de GNNs & GCN, GAT, GraphSAGE & Fundamenta a escolha das arquiteturas de IA para a Fase III. \\ \hline
-Altman et al. (2023) \cite{Altman2023Realistic} & Dados Sintéticos & Simulação Multiagente (AMLSim) & Valida o uso do dataset \texttt{AMLworld} para treinamento realista. \\ \hline
-Liu et al. (2022) \cite{BOND_NeurIPS_2022} & Avaliação & Benchmarking Sistemático & Fornece o protocolo para distinguir eficácia em diferentes tipos de anomalias. \\ \hline
-\end{tabular}%
-}
-\end{table}
 
 \section{Conclusão}
 

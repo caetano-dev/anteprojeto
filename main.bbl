@@ -94,22 +94,25 @@
            given={Erik},
            giveni={E\bibinitperiod},
            givenun=0}}%
-        {{un=0,uniquepart=base,hash=ac3cd014ffcfc427fbbd0b981ef4e322}{%
-           family={Blanusa},
+        {{un=0,uniquepart=base,hash=00155349f94bd67f93d102ebb54f3f5b}{%
+           family={Blanuša},
            familyi={B\bibinitperiod},
            given={Jovan},
            giveni={J\bibinitperiod},
            givenun=0}}%
-        {{un=0,uniquepart=base,hash=ed01ad71dfebfefb182f8da1c728708d}{%
+        {{un=0,uniquepart=base,hash=6c52b6366ea05d04190f5936a3ad8aab}{%
            family={Niederhäusern},
            familyi={N\bibinitperiod},
            given={Luc},
            giveni={L\bibinitperiod},
-           givenun=0}}%
-        {{un=0,uniquepart=base,hash=26a5952d9a6bf76b1bd8f000bbf36ae6}{%
+           givenun=0,
+           prefix={von},
+           prefixi={v\bibinitperiod},
+           prefixun=0}}%
+        {{un=0,uniquepart=base,hash=25694f57213c074b0d4955138e221de7}{%
            family={Egressy},
            familyi={E\bibinitperiod},
-           given={Beni},
+           given={Béni},
            giveni={B\bibinitperiod},
            givenun=0}}%
         {{un=0,uniquepart=base,hash=1f91ab368e4d0f766cfebdafa691b404}{%
@@ -125,20 +128,28 @@
            giveni={K\bibinitperiod},
            givenun=0}}%
       }
+      \list{location}{1}{%
+        {New Orleans, LA, USA}%
+      }
+      \list{publisher}{1}{%
+        {Curran Associates Inc.}%
+      }
       \strng{namehash}{05f619ed7bb49f9a27ea72b184e6340e}
-      \strng{fullhash}{c0f87f6eec991074b7c9e96672450305}
+      \strng{fullhash}{30ad353de7594e19d5b0f750cd47dc8d}
       \strng{bibnamehash}{05f619ed7bb49f9a27ea72b184e6340e}
       \strng{authorbibnamehash}{05f619ed7bb49f9a27ea72b184e6340e}
       \strng{authornamehash}{05f619ed7bb49f9a27ea72b184e6340e}
-      \strng{authorfullhash}{c0f87f6eec991074b7c9e96672450305}
+      \strng{authorfullhash}{30ad353de7594e19d5b0f750cd47dc8d}
       \field{sortinit}{A}
       \field{sortinithash}{2f401846e2029bad6b3ecc16d50031e2}
       \field{extradatescope}{labelyear}
       \field{labeldatesource}{}
       \field{labelnamesource}{author}
       \field{labeltitlesource}{title}
-      \field{month}{12}
-      \field{title}{Realistic Synthetic Financial Transactions for Anti-Money Laundering Models}
+      \field{abstract}{With the widespread digitization of finance and the increasing popularity of cryptocurrencies, the sophistication of fraud schemes devised by cybercriminals is growing. Money laundering - the movement of illicit funds to conceal their origins - can cross bank and national boundaries, producing complex transaction patterns. The UN estimates 2-5\% of global GDP or $0.8 - $2.0 trillion dollars are laundered globally each year. Unfortunately, real data to train machine learning models to detect laundering is generally not available, and previous synthetic data generators have had significant shortcomings. A realistic, standardized, publicly-available benchmark is needed for comparing models and for the advancement of the area. To this end, this paper contributes a synthetic financial transaction dataset generator and a set of synthetically generated AML (Anti-Money Laundering) datasets. We have calibrated this agent-based generator to match real transactions as closely as possible and made the datasets public. We describe the generator in detail and demonstrate how the datasets generated can help compare different machine learning models in terms of their AML abilities. In a key way, using synthetic data in these comparisons can be even better than using real data: the ground truth labels are complete, whilst many laundering transactions in real data are never detected.}
+      \field{booktitle}{Proceedings of the 37th International Conference on Neural Information Processing Systems}
+      \field{series}{NIPS '23}
+      \field{title}{Realistic synthetic financial transactions for anti-money laundering models}
       \field{year}{2023}
     \endentry
     \entry{Centrality_SNA}{article}{}
